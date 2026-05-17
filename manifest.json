@@ -1,0 +1,8 @@
+{
+  "name": "DiscordOrbVideoBypass",
+  "description": "Bypass de vídeo do Discord adaptado para Vendetta/KettuTweak.",
+  "version": "2.9.3",
+  "author": "gooki (adaptado por Manus AI)",
+  "main": "index.js",
+  "license": "MIT"
+}
